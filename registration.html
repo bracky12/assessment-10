@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Capella Volunteers - Registration</title>
+    <link rel="stylesheet" href="css/styles.wk09.css">
+</head>
+<body>
+
+<div class="top">
+    <a class="logo" href="registration.html">CapellaVolunteers<span class="org">.org</span></a>
+</div>
+
+<nav>
+    <ul>
+        <li><a href="registration.html">Home</a></li>
+        <li><a href="registration.html">Invitation</a></li>
+        <li><a href="registration.html">Volunteers</a></li>
+        <li><a href="registration.html">Gallery</a></li>
+        <li><a href="registration.html">Registration</a></li>
+    </ul>
+</nav>
+
+<main id="form-container">
+
+    <!-- MUST POINT TO confirm.html -->
+    <form action="confirm.html" id="reg-form" class="registration-form">
+
+        <label for="reg-username-input">User Name:</label>
+        <input type="text" id="reg-username-input" required minlength="5">
+
+        <label for="reg-password-input">Password:</label>
+        <input type="password" id="reg-password-input" required minlength="8">
+
+        <label for="reg-password-verify-input">Password Verify:</label>
+        <input type="password" id="reg-password-verify-input" required minlength="8">
+
+        <label for="reg-first-name-input">First Name:</label>
+        <input type="text" id="reg-first-name-input" required>
+
+        <label for="reg-last-name-input">Last Name:</label>
+        <input type="text" id="reg-last-name-input" required>
+
+        <label for="reg-email-input">Email:</label>
+        <input type="email" id="reg-email-input" required>
+
+        <label for="reg-phone-input">Phone:</label>
+        <input type="text" id="reg-phone-input" placeholder="(xxx) xxx-xxxx">
+
+        <fieldset id="reg-newsletter-signup">
+            <legend>Newsletter Signup</legend>
+            <label for="newsletter-yes">Yes</label>
+            <input type="radio" name="newsletter" id="newsletter-yes" value="Yes" checked>
+
+            <label for="newsletter-no">No</label>
+            <input type="radio" name="newsletter" id="newsletter-no" value="No">
+        </fieldset>
+
+        <input type="submit" id="reg-submit-button" value="Register">
+
+        <div id="reg-result-message"></div>
+
+    </form>
+</main>
+
+<footer>rev. 2024 for work in IT3240</footer>
+
+<script src="js/registration.js"></script>
+</body>
+</html>
